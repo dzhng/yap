@@ -18,3 +18,5 @@ fixtures/launch-video/session/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
 **/generated/** linguist-generated
 **/*.generated.* linguist-generated
 **/vendor/** linguist-vendored
+# Imported from dzhng/skills and maintained upstream.
+.agents/skills/isometric-motion/** linguist-vendored
